@@ -1,5 +1,7 @@
 # Java Workflow Assistant
 
+**[Try the live demo](https://jcarter-dev.github.io/java-workflow-assistant/)**
+
 Paste a compiler diagnostic or a unified Git diff, then click **Analyze**. Compiler mode matches common errors and offers first checks. Diff mode counts added and removed lines by file and reports binary/rename markers when present. It never runs Java, reads Git history, edits source, or claims to understand code behavior.
 
 ## Run
