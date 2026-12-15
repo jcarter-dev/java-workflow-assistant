@@ -8,6 +8,14 @@ Find the first error in a failed Java build and check whether that line appears 
 2. Optionally paste a unified diff from the same working copy, or open a local patch file.
 3. Select **Analyze build**. You'll see the first error, its original context, and a suggested next check. If the diff includes the error line, the app shows whether it was added or just shown for context. Start there, but check the code before assuming that’s what broke the build.
 
+## Visual design
+
+## A look at the workbench
+
+The paper-and-ink layout puts the compiler log next to the patch on desktop. On a phone, the two inputs stack in order. The workbench follows system high-contrast preferences and doesn’t animate.
+
+[Desktop screenshot](docs/images/java-interface-desktop.webp) · [Phone screenshot](docs/images/java-interface-mobile.webp)
+
 ## Run offline
 
 Download the repository, unzip it, and open `index.html` in a modern browser. Keep `logic.js` and `example.js` next to it. The browser app doesn't need a JDK, server, account, or network. It does not run commands or store or upload inputs.
