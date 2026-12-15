@@ -6,7 +6,7 @@ Find the first error in a failed Java build and check whether that line appears 
 
 1. Paste raw English `javac` output or open a local text log.
 2. Optionally paste a unified diff from the same working copy, or open a local patch file.
-3. Select **Analyze build**. You'll see the first error, its original context, and a suggested next check. When a complete hunk covers the new-side line, the app distinguishes an added line from unchanged context. A match is a lead, not proof of the cause.
+3. Select **Analyze build**. You'll see the first error, its original context, and a suggested next check. If the diff includes the error line, the app shows whether it was added or just shown for context. Start there, but check the code before assuming that’s what broke the build.
 
 ## Run offline
 
