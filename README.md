@@ -1,8 +1,8 @@
 # Java Workflow Assistant
 
-**[Try the live demo](https://jcarter-dev.github.io/java-workflow-assistant/)**
+**[Try the live demo](https://jcarter-dev.github.io/java-workflow-assistant/)** · [Back to the portfolio](https://github.com/jcarter-dev)
 
-Find the first error in a failed Java build and check whether that line appears in a Git diff. Click **Replay a real compiler error** to see the full workflow before supplying your own files.
+Find the first error in a failed Java build and check whether that line appears in a Git diff. Click **Replay a real compiler error** to load a failed build and its matching diff without uploading anything.
 
 1. Paste raw English `javac` output or open a local text log.
 2. Optionally paste a unified diff from the same working copy, or open a local patch file.
