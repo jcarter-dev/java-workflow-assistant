@@ -2,17 +2,27 @@
 
 **[Try the live demo](https://jcarter-dev.github.io/java-workflow-assistant/)**
 
-Paste a compiler diagnostic or a unified Git diff, then click **Analyze**. Compiler mode matches common errors and offers first checks. Diff mode counts added and removed lines by file and reports binary/rename markers when present. It never runs Java, reads Git history, edits source, or claims to understand code behavior.
+Find the first error in a failed Java build and check whether that line appears in a Git diff. Click **Replay a real compiler error** to see the full workflow before supplying your own files.
 
-## Run
+1. Paste raw English `javac` output or open a local text log.
+2. Optionally paste a unified diff from the same working copy, or open a local patch file.
+3. Select **Analyze build**. You'll see the first error, its original context, and a suggested next check. When a complete hunk covers the new-side line, the app distinguishes an added line from unchanged context. A match is a lead, not proof of the cause.
 
-Unzip, keep the files together, and open `index.html` in a modern browser. No build, account, or network required. Start with **Load sample**. You can also serve the folder as a static site without adding a backend.
+## Run offline
 
-## Test
+Download the repository, unzip it, and open `index.html` in a modern browser. Keep `logic.js` and `example.js` next to it. The browser app doesn't need a JDK, server, account, or network. It does not run commands or store or upload inputs.
 
-With Node.js 18 or newer installed, run `node --test` from this folder. Node is not needed to use the app. Inputs are rendered as text and never sent or stored by the app.
+## Reproduce the example
 
-## Scope
+`examples/fixed/Invoice.java` compiles. In `examples/broken/Invoice.java`, a case mismatch makes line 4 fail. The example runner uses the available JDK compiler and captures an actual Git diff in a temporary directory. It changes neither your source files nor your Git index.
 
-Version 0.1 is a small rule-based starter. It gives hints for supported inputs, not a complete diagnosis. The next release should expand based on real examples rather than adding a cloud dependency.
+```sh
+node --test
+node examples/reproduce.cjs
+```
 
+The tests need Node.js 18+. Reproducing the inputs also needs Java 11+ with the JDK compiler and Git. Use `node examples/reproduce.cjs --write` only when regenerating the checked-in example.
+
+## Supported inputs
+
+Designed for English javac output and ordinary unified text diffs. Maven/Gradle wrappers, localized output, binary patches, combined merge diffs, and Git's escaped filenames aren't fully supported. If a path is ambiguous or a hunk incomplete, the assistant doesn't guess. Always compare against a diff from the same checkout that generated the log.
