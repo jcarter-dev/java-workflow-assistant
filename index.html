@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <title>Java Workflow Assistant</title><style>
-:root{color-scheme:light;font:16px/1.55 system-ui,sans-serif;--paper:#f7f2e8;--ink:#252121;--muted:#5e5350;--rust:#9c3720;--blue:#214490;--edge:#927e71;--white:#fffdf8;color:var(--ink);background:var(--paper)}*{box-sizing:border-box}body{margin:0;background:repeating-linear-gradient(0deg,transparent 0 31px,#6235260d 31px 32px),linear-gradient(135deg,#f4d8bd,transparent 58%);min-height:100vh}main{width:min(100% - 2rem,68rem);margin:auto;padding:clamp(1rem,4vw,3.3rem) 0}header{padding:1.2rem 0 1.6rem;border-block:4px double var(--ink);position:relative}header p{margin:.55rem 0 0;max-width:52ch}.eyebrow,.file-label,.badge,pre,textarea{font-family:ui-monospace,Consolas,monospace}.eyebrow{color:var(--rust);font-weight:750;letter-spacing:.1em;font-size:.78rem}.eyebrow strong{color:var(--white);background:var(--rust);padding:.2rem .4rem;margin-right:.5rem}h1{font:700 clamp(2.05rem,6vw,4.35rem)/1.04 Georgia,serif;letter-spacing:-.035em;margin:.7rem 0 .3rem}h2{font:700 1.3rem/1.2 Georgia,serif;margin:0 0 .6rem}h3{margin:.7rem 0 .35rem}label{display:block;margin:.5rem 0 .3rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.grid>section,.result{min-width:0;background:var(--white);border:1px solid var(--edge);padding:clamp(.8rem,2.3vw,1.4rem);box-shadow:4px 4px #3b251b17}.grid>section{border-top:4px solid var(--rust)}.grid>section+section{border-top-color:var(--blue)}.result{margin-top:1rem;border-left:5px solid var(--blue)}textarea,pre{width:100%;border:1px solid var(--edge);background:#faf4e9;color:inherit;border-radius:2px;padding:.65rem;font-size:.9rem;line-height:1.5}textarea{resize:vertical}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:.4rem 0}.file{font:inherit;max-width:100%;min-height:44px}.file::file-selector-button{min-height:40px;margin-right:.4rem;font:inherit;border:1px solid var(--blue);color:var(--blue);background:var(--white);cursor:pointer}.file-label,.small,footer{font-size:.9rem;color:var(--muted)}button{font:inherit;font-weight:700;min-height:44px;background:var(--blue);color:white;border:2px solid var(--blue);border-radius:2px;padding:.45rem .8rem;cursor:pointer}button:hover{background:#142e67}button.alt{background:var(--white);color:var(--blue)}button.alt:hover{background:#e9eefc}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.actions{display:flex;flex-wrap:wrap;gap:.65rem;margin:1rem 0}.badge{color:var(--rust);font-weight:700}.step{max-width:65ch}#status:empty{display:none}footer{margin-top:1.4rem;border-top:1px solid var(--edge);padding-top:.75rem}@media(max-width:43rem){.grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}@media(prefers-contrast:more){:root{--edge:#242020;--muted:#242020}body{background:var(--paper)}}@media(forced-colors:active){body{background:Canvas}.grid>section,.result{box-shadow:none;border-color:CanvasText}:focus-visible{outline-color:Highlight}}
+:root{color-scheme:light;font:16px/1.55 system-ui,sans-serif;--paper:#f7f2e8;--ink:#252121;--muted:#5e5350;--rust:#9c3720;--blue:#214490;--edge:#927e71;--white:#fffdf8;color:var(--ink);background:var(--paper)}*{box-sizing:border-box}body{margin:0;background:repeating-linear-gradient(0deg,transparent 0 31px,#6235260d 31px 32px),linear-gradient(135deg,#f4d8bd,transparent 58%);min-height:100vh}main{width:min(100% - 2rem,68rem);margin:auto;padding:clamp(1rem,4vw,3.3rem) 0}header{padding:1.2rem 0 1.6rem;border-block:4px double var(--ink);position:relative}header p{margin:.55rem 0 0;max-width:52ch}.eyebrow,.file-label,.badge,pre,textarea{font-family:ui-monospace,Consolas,monospace}.eyebrow{color:var(--rust);font-weight:750;letter-spacing:.1em;font-size:.78rem}.eyebrow strong{color:var(--white);background:var(--rust);padding:.2rem .4rem;margin-right:.5rem}h1{font:700 clamp(2.05rem,6vw,4.35rem)/1.04 Georgia,serif;letter-spacing:-.035em;margin:.7rem 0 .3rem}h2{font:700 1.3rem/1.2 Georgia,serif;margin:0 0 .6rem}h3{margin:.7rem 0 .35rem}label{display:block;margin:.5rem 0 .3rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.grid>section,.result{min-width:0;background:var(--white);border:1px solid var(--edge);padding:clamp(.8rem,2.3vw,1.4rem);box-shadow:4px 4px #3b251b17}.grid>section{border-top:4px solid var(--rust)}.grid>section+section{border-top-color:var(--blue)}.result{margin-top:1rem;border-left:5px solid var(--blue)}textarea,pre{width:100%;border:1px solid var(--edge);background:#faf4e9;color:inherit;border-radius:2px;padding:.65rem;font-size:.9rem;line-height:1.5}textarea{resize:vertical}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:.4rem 0}.file{font:inherit;max-width:100%;min-height:44px}.file::file-selector-button{min-height:40px;margin-right:.4rem;font:inherit;border:1px solid var(--blue);color:var(--blue);background:var(--white);cursor:pointer}.file-label,.small,footer{font-size:.9rem;color:var(--muted)}button{font:inherit;font-weight:700;min-height:44px;background:var(--blue);color:white;border:2px solid var(--blue);border-radius:2px;padding:.45rem .8rem;cursor:pointer}button:hover{background:#142e67}button:disabled{opacity:.6;cursor:not-allowed}button.alt{background:var(--white);color:var(--blue)}button.alt:hover{background:#e9eefc}:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.actions{display:flex;flex-wrap:wrap;gap:.65rem;margin:1rem 0}.badge{color:var(--rust);font-weight:700}.step{max-width:65ch}#status:empty{display:none}footer{margin-top:1.4rem;border-top:1px solid var(--edge);padding-top:.75rem}@media(max-width:43rem){.grid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}@media(prefers-contrast:more){:root{--edge:#242020;--muted:#242020}body{background:var(--paper)}}@media(forced-colors:active){body{background:Canvas}.grid>section,.result{box-shadow:none;border-color:CanvasText}:focus-visible{outline-color:Highlight}}
 </style><style id="jxsh-brand-links">/* Keep the existing signature styling, only add link behavior. */a.jxsh-link,a.jxsh-link:hover,a.jxsh-link:visited{text-decoration:none !important;cursor:pointer}a.jxsh-inline,a.jxsh-inline:hover,a.jxsh-inline:visited{color:inherit;font:inherit;letter-spacing:inherit}a.jxsh-link:focus-visible{outline:2px solid currentColor;outline-offset:4px}</style></head><body><main>
 <header><div class="eyebrow"><a class="jxsh-link jxsh-inline" href="https://jcarter-dev.github.io/jcarter-dev/portfolio/" aria-label="JXSH portfolio home"><strong>JXSH</strong></a> BUILD WORKBENCH</div><h1>Java Workflow Assistant</h1><p>Find the first failed line, see whether it changed, and decide what to check next.</p></header>
 <div class="actions"><button id="replay">Replay a real compiler error</button><button id="clear" class="alt">Clear inputs</button></div>
@@ -16,6 +16,22 @@
 <script src="logic.js"></script><script src="example.js"></script><script>
 const $=id=>document.getElementById(id),log=$("log"),patch=$("patch"),details=$("details"),status=$("status");
 function add(tag,text,cls){const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;details.append(el);}
+const pending=new Map(),run=$("run");
+function syncLoading(){run.disabled=pending.size>0;}
+function resetResult(message){
+ details.replaceChildren();add("p",message,"small");
+}
+function changed(message){
+ resetResult("Inputs changed. Select Analyze build to see the current result.");
+ status.textContent=message;
+}
+function cancelRead(id){
+ pending.delete(id);$(id).value="";syncLoading();
+}
+for(const [id,target] of [["log-file",log],["patch-file",patch]])target.addEventListener("input",()=>{
+ cancelRead(id);
+ changed(pending.size?"Reading the other local file…":"Inputs changed. Analyze again.");
+});
 function analyze(){
  details.replaceChildren();
  const data=workflow.report(log.value,patch.value);
@@ -40,22 +56,35 @@ function analyze(){
  }
  $("result-title").focus();
 }
-$("run").onclick=()=>{status.textContent="";analyze();};
+run.onclick=()=>{if(pending.size)return;status.textContent="";analyze();};
 $("replay").onclick=()=>{
  log.value=javaExample.log;patch.value=javaExample.patch;
- for(const id of ["log-file","patch-file"])$(id).value="";
+ for(const id of ["log-file","patch-file"])cancelRead(id);
  status.textContent="Loaded real javac and Git output from the bundled example.";analyze();
 };
-$("clear").onclick=()=>{for(const id of ["log","patch","log-file","patch-file"])$(id).value="";
+$("clear").onclick=()=>{for(const id of ["log","patch"])$(id).value="";for(const id of ["log-file","patch-file"])cancelRead(id);
  status.textContent="Inputs cleared.";details.replaceChildren();add("p","Add your inputs or replay the example.","small");log.focus();};
 for(const [id,target] of [["log-file",log],["patch-file",patch]])$(id).addEventListener("change",async event=>{
  const input=event.currentTarget,file=input.files[0];
- if(!file)return;
- if(file.size>400000){status.textContent="File is too large. Use a smaller text excerpt.";return;}
- try{const text=await file.text();
- if(input.files[0]!==file)return;
- if(text.length>workflow.LIMIT||text.includes("\u0000")){status.textContent="Choose a plain-text file under 100,000 characters.";return;}
- target.value=text;status.textContent="Local file loaded. Select Analyze build.";
- }catch{status.textContent="Could not read that local file.";}
+ if(!file){cancelRead(id);return;}
+ const token={};pending.set(id,token);syncLoading();
+ resetResult("Reading local file. Select Analyze build when it finishes.");
+ status.textContent="Reading local file…";
+ try{
+   if(file.size>400000){status.textContent="File is too large. Previous text kept.";input.value="";return;}
+   const text=await file.text();
+   if(pending.get(id)!==token||input.files[0]!==file)return;
+   if(text.length>workflow.LIMIT||text.includes("\u0000")){
+     status.textContent="Choose a plain-text file under 100,000 characters. Previous text kept.";input.value="";return;
+   }
+   target.value=text;changed("Local file loaded. Select Analyze build.");
+ }catch{
+   if(pending.get(id)===token){status.textContent="Could not read that local file. Previous text kept.";input.value="";}
+ }finally{
+   if(pending.get(id)===token){
+     pending.delete(id);syncLoading();
+     resetResult(pending.size?"Reading local file. Select Analyze build when it finishes.":"Review the current inputs, then select Analyze build.");
+   }
+ }
 });
 </script></body></html>
